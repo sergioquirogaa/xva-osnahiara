@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XV Años - Nahiara Janady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- ESTILOS BASE --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #70727d; /* Color de fondo gris/pizarra de tus capturas */
+            overflow-x: hidden;
+        }
+
+        /* Tipografía de títulos */
+        h1, h2, h3, .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* --- 1. SECCIÓN HERO (FOTO PRINCIPAL) --- */
+        .hero-section {
+            height: 100vh; /* Pantalla completa */
+            width: 100%;
+            /* TU FOTO AQUÍ */
+            background: url('SQB_2627.jpg') no-repeat center center / cover;
+            position: relative;
+            display: flex;
+            align-items: flex-end; /* Texto abajo */
+            justify-content: center;
+        }
+        
+        /* Sombra suave abajo para que se lea el texto */
+        .hero-overlay {
+            position: absolute;
+            bottom: 0; left: 0; width: 100%; height: 50%;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+        }
+
+        .hero-text {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            padding-bottom: 60px;
+            width: 100%;
+        }
+
+        .hero-text h3 {
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 5px;
+        }
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .hero-text p {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        /* --- CONTENEDOR GRIS (RESTO DE LA INFO) --- */
+        .info-container {
+            background-color: #70727d; /* El gris de tus capturas */
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        /* --- 2. CUENTA REGRESIVA --- */
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 60px;
+            border-bottom: 1px solid rgba(255,255,255,0.2); /* Línea divisoria sutil */
+            padding-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .countdown-item { text-align: center; }
+        .countdown-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        .countdown-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+
+        /* --- 3. ITINERARIO --- */
+        .section-title {
+            font-size: 2.8rem;
+            color: #e0e0e0;
+            margin-bottom: 40px;
+            font-weight: 700;
+        }
+
+        .itinerary-item {
+            margin-bottom: 50px;
+        }
+        .itinerary-item i {
+            font-size: 3rem;
+            color: #dcdcdc;
+            margin-bottom: 15px;
+        }
+        .itinerary-item h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        .itinerary-item p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* --- 4. VESTIMENTA --- */
+        .dresscode-box {
+            margin-top: 60px;
+            margin-bottom: 60px;
+        }
+        .dresscode-text {
+            font-size: 1.2rem;
+            max-width: 500px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        /* --- 5. UBICACIÓN (MAPA) --- */
+        .location-section {
+            margin-bottom: 60px;
+        }
+        .location-address {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        .map-wrapper {
+            width: 100%;
+            height: 400px;
+            max-width: 800px;
+            margin: 0 auto;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* --- 6. CONFIRMACIÓN (WHATSAPP) --- */
+        .rsvp-section {
+            padding-top: 20px;
+            padding-bottom: 40px;
+        }
+        .rsvp-title {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            background-color: #1ebc57;
+        }
+        .whatsapp-btn i { margin-right: 8px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-text h1 { font-size: 2.2rem; }
+            .countdown-number { font-size: 2rem; }
+            .section-title { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h3>XV Años</h3>
+            <h1>NAHIARA JANADY</h1>
+            <p>29 de diciembre de 2025 | 20:00 Hrs.</p>
+        </div>
+    </header>
+
+    <div class="info-container">
+
+        <div class="countdown-container" id="countdown">
+            <div class="countdown-item"><div class="countdown-number" id="days">00</div><div class="countdown-label">Días</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="hours">00</div><div class="countdown-label">Horas</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="minutes">00</div><div class="countdown-label">Minutos</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="seconds">00</div><div class="countdown-label">Segundos</div></div>
+        </div>
+
+        <h2 class="section-title">Itinerario</h2>
+        
+        <div class="itinerary-item">
+            <i class="fas fa-church"></i>
+            <h4>Misa - Templo Don Bosco</h4>
+            <p>19:00 hrs.</p>
+        </div>
+
+        <div class="itinerary-item">
+            <i class="fas fa-glass-cheers"></i>
+            <h4>Fiesta - Salón Omega</h4>
+            <p>20:00 hrs.</p>
+        </div>
+
+        <div class="dresscode-box">
+            <h2 class="section-title">Vestimenta</h2>
+            <p class="dresscode-text">No utilizar vestimenta color plateado o azul marino.</p>
+        </div>
+
+        <div class="location-section">
+            <h2 class="section-title">Ubicación</h2>
+            <p class="location-address">Salón Omega, Calle 16 Acaray, Minga Guazú, Paraguay</p>
+            
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.6789!2d-54.76!3d-25.47!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDI4JzE2LjgiUyA1NMKwNDUnMzQuMCJX!5e0!3m2!1ses!2spy!4v1600000000000!5m2!1ses!2spy" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        <div class="rsvp-section">
+            <p class="rsvp-title">Confirmar asistencia hasta 15 de Diciembre</p>
+            <a href="https://wa.me/595973101015?text=Hola!%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Nahiara" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Confirmar por WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <script>
+        // --- LÓGICA DE CUENTA REGRESIVA ---
+        const fechaEvento = new Date("December 29, 2025 20:00:00").getTime();
+
+        const x = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = fechaEvento - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML = "¡ES HOY!";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
